@@ -32,6 +32,8 @@ This repository provides valuable reference for researchers in the field of mult
 
 ### Vision (Image)👀 
 
+* [2611] [ViRA] [ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) [[Code 💻](https://github.com/huawei-lin/ViRA)]
+
 * [2601] [ReFine-RFT] [Can Textual Reasoning Improve the Performance of MLLMs on Fine-grained Visual Classification?](https://arxiv.org/abs/2601.06993) [[Project 🌐](https://refine-rft.github.io/)]  [[Code 💻](https://github.com/jiezhu23/ReFine-RFT)]
 
 * [2512] [OneThinker] [OneThinker: All-in-one Reasoning Model for Image and Video](https://arxiv.org/abs/2512.03043)  [[Models 🤗](https://huggingface.co/OneThink)]  [[Datasets 🤗](https://huggingface.co/OneThink)]  [[Code 💻](https://github.com/tulerfeng/OneThinker)] 
