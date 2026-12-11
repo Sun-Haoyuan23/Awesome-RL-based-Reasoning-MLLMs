@@ -333,6 +333,8 @@ This repository provides valuable reference for researchers in the field of mult
 
 ### Vision (Video)📹 
 
+* [2611] [PMM] [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408) [[Project 🌐](https://shadow-weave.github.io/PMM/)] [[Code 💻](https://github.com/Shadow-Weave/PMM)]
+
 * [2508] [VITAL] [Thinking With Videos: Multimodal Tool-Augmented RL for Long Video Reasoning](https://arxiv.org/abs/2508.04416)  [[Project 🌐](https://zhang9302002.github.io/thinkingwithvideos-page/)] [[Dataset 🤗](https://huggingface.co/datasets/zhang9302002/MultiTaskVideoReasoning)] [[Code 💻](https://github.com/zhang9302002/ThinkingWithVideos)] 
   
 * [2507] [LongVILA-R1] [Scaling RL to Long Videos](https://arxiv.org/abs/2507.07966)  [[Code 💻](https://github.com/NVlabs/Long-RL)]
