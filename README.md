@@ -541,6 +541,8 @@ This repository provides valuable reference for researchers in the field of mult
 
 ### 3D & Metaverse🌠
 
+* [2610] [Ψ-0.6] [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) [[Project 🌐](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)]  [[GitHub](https://github.com/neuroailab/psi-0.6)]
+
 * [2603] [3D-RFT] [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene Understanding](https://arxiv.org/abs/2603.04976) [[Project 🌐](https://3d-rft.github.io/)]  [[Code 💻](https://github.com/3D-RFT/3D-RFT)]
 
 * [2507] [3D-R1] [3D-R1: Enhancing Reasoning in 3D VLMs for Unified Scene Understanding](https://arxiv.org/abs/2507.23478) [[Project 🌐](https://aigeeksgroup.github.io/3D-R1/)] [[Models 🤗](https://huggingface.co/AIGeeksGroup/3D-R1)] [[Dataset 🤗](https://huggingface.co/datasets/AIGeeksGroup/Scene-30K)] [[Code 💻](https://github.com/AIGeeksGroup/3D-R1)]
