@@ -483,6 +483,8 @@ This repository provides valuable reference for researchers in the field of mult
 
 ### GUI Agent📲
 
+* [2609] [TailRL] [Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987)  [[Project 🌐](https://zanette-labs.github.io/TailRL-website/)]  [[Code 💻](https://github.com/Zanette-Labs/TailRL)]
+
 * [2509] [UI-S1] [UI-S1: Advancing GUI Automation via Semi-online Reinforcement Learning](https://arxiv.org/abs/2509.11543)  [[Model 🤗](https://huggingface.co/mPLUG/UI-S1-7B)]  [[Dataset 🤗](https://huggingface.co/datasets/mPLUG/UI_S1_dataset)]  [[Code 💻](https://github.com/X-PLUG/MobileAgent/tree/main/UI-S1)]
 
 * [2508] [CODA] [CODA: Coordinating the Cerebrum and Cerebellum for a Dual-Brain Computer Use Agent with Decoupled Reinforcement Learning](https://arxiv.org/abs/2508.20096)  [[Model 🤗](https://huggingface.co/OpenIXCLab/CODA-PLANNER-TARS-32B)] [[Code 💻](https://github.com/OpenIXCLab/CODA)]
